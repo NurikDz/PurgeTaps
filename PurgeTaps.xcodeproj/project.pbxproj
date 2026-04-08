@@ -1,0 +1,431 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05218769CF2C1235B00185EC /* ProcessTerminationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6EC1DE6F6B48A5776678AD2 /* ProcessTerminationService.swift */; };
+		0F9904156E1061336CE4ACA1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 750DB52E23B908A930F966D2 /* Assets.xcassets */; };
+		101897DE6A6DC281DEE4316E /* SystemAppGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E18CB54F929D4134C8FDB9E /* SystemAppGuard.swift */; };
+		316F7C12B56EE211EB07E388 /* MenuBarPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC5462ED298276458FC46AE6 /* MenuBarPanelController.swift */; };
+		35EF83D715F2F1CE07834385 /* MainMenuConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E651AE4B3BCAFD4BACAE95D6 /* MainMenuConfigurator.swift */; };
+		4EB9F943D6207734B5086569 /* UninstallerPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 093F6F6D382B889333EC27D5 /* UninstallerPanelView.swift */; };
+		55CB67FC65FCF29A233B7E09 /* UninstallerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0576DAA16FB7939F0B5346 /* UninstallerViewModel.swift */; };
+		5C8E0C083BA15EDC2A3D1AD7 /* ProcessEnumerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77D599A3F5DCACCA4D165315 /* ProcessEnumerator.swift */; };
+		6F3FF9F8702B0F9165C1CEE2 /* PurgeTapsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFF455BAA979C563822D853B /* PurgeTapsApp.swift */; };
+		A23FA49719B7E4BF2170C740 /* AppPurgeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C65270A55727615CF6AA60A /* AppPurgeService.swift */; };
+		A2ED4F5AEC6AA62795B0D4CA /* RootPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7457CF43D60E74B89C2C645D /* RootPanelView.swift */; };
+		A6DF1ACD60FC5D43AA4CE705 /* ProcessIconResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E2C472D52EC3B0985394C8E /* ProcessIconResolver.swift */; };
+		AA15FCB59C8022294A5D3775 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2929DEBAC8E54ACD1E8AF334 /* Localizable.strings */; };
+		C7347C30FA8AAD5DD32B6C12 /* GlassMaterial.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE259A11FF6378144C7886F /* GlassMaterial.swift */; };
+		C98A6271FD4C8FFD6F30D76D /* ProcessListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33F7530FF0571F297EB6E9C /* ProcessListViewModel.swift */; };
+		D526A1747AA31F0CDACE78FB /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF13A79922206722B3F449F /* L10n.swift */; };
+		D5B445E1270159B7EDC54254 /* IconBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE99A837974E9F591E665D8A /* IconBarView.swift */; };
+		DD0C44DF845908ACDAF2252D /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C84526FF1265C9555C850A3 /* AppState.swift */; };
+		EBD2DA8944BC6338D02502A6 /* ProcessPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4DC45A83F0E42AE97B40F37 /* ProcessPanelView.swift */; };
+		EC2996837733C81DDE4C2088 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12D59635E8B692CC290D2AF7 /* AppDelegate.swift */; };
+		ECFC3D8E3C318326273010B6 /* InstalledAppsScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1EF0507EA9806166DD34213 /* InstalledAppsScanner.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		019F00C2165333AFCFB4773E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		08E7F04410C26AC599B866D2 /* PurgeTaps.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PurgeTaps.entitlements; sourceTree = "<group>"; };
+		093F6F6D382B889333EC27D5 /* UninstallerPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UninstallerPanelView.swift; sourceTree = "<group>"; };
+		0BE259A11FF6378144C7886F /* GlassMaterial.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassMaterial.swift; sourceTree = "<group>"; };
+		0C84526FF1265C9555C850A3 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		12D59635E8B692CC290D2AF7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2929DEBAC8E54ACD1E8AF334 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		4E18CB54F929D4134C8FDB9E /* SystemAppGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAppGuard.swift; sourceTree = "<group>"; };
+		6C65270A55727615CF6AA60A /* AppPurgeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPurgeService.swift; sourceTree = "<group>"; };
+		7457CF43D60E74B89C2C645D /* RootPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootPanelView.swift; sourceTree = "<group>"; };
+		750DB52E23B908A930F966D2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		77D599A3F5DCACCA4D165315 /* ProcessEnumerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessEnumerator.swift; sourceTree = "<group>"; };
+		8E2C472D52EC3B0985394C8E /* ProcessIconResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessIconResolver.swift; sourceTree = "<group>"; };
+		B4DC45A83F0E42AE97B40F37 /* ProcessPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessPanelView.swift; sourceTree = "<group>"; };
+		BE0576DAA16FB7939F0B5346 /* UninstallerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UninstallerViewModel.swift; sourceTree = "<group>"; };
+		C1EF0507EA9806166DD34213 /* InstalledAppsScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstalledAppsScanner.swift; sourceTree = "<group>"; };
+		CE99A837974E9F591E665D8A /* IconBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconBarView.swift; sourceTree = "<group>"; };
+		CFF455BAA979C563822D853B /* PurgeTapsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurgeTapsApp.swift; sourceTree = "<group>"; };
+		DEF13A79922206722B3F449F /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		E5114307BAB7F8C90A707566 /* PurgeTaps.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PurgeTaps.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E651AE4B3BCAFD4BACAE95D6 /* MainMenuConfigurator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuConfigurator.swift; sourceTree = "<group>"; };
+		F33F7530FF0571F297EB6E9C /* ProcessListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessListViewModel.swift; sourceTree = "<group>"; };
+		F6EC1DE6F6B48A5776678AD2 /* ProcessTerminationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessTerminationService.swift; sourceTree = "<group>"; };
+		FC5462ED298276458FC46AE6 /* MenuBarPanelController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPanelController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1064EAA1A6E945DB39A7A01C /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				DEF13A79922206722B3F449F /* L10n.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		12A88C53A6A11EFED4BB8E48 = {
+			isa = PBXGroup;
+			children = (
+				2D6A516E487D3375D52CC663 /* PurgeTaps */,
+				A2BF8F969D27AD499BB23F00 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2D6A516E487D3375D52CC663 /* PurgeTaps */ = {
+			isa = PBXGroup;
+			children = (
+				750DB52E23B908A930F966D2 /* Assets.xcassets */,
+				019F00C2165333AFCFB4773E /* Info.plist */,
+				2929DEBAC8E54ACD1E8AF334 /* Localizable.strings */,
+				08E7F04410C26AC599B866D2 /* PurgeTaps.entitlements */,
+				9B2271AE6FAEA14E064EB9EA /* App */,
+				EAC616ACAC06058942FE4451 /* Models */,
+				6CCD1D1B2EFE639C1D0DB82A /* Services */,
+				1064EAA1A6E945DB39A7A01C /* Utilities */,
+				6FE747BD4AFEA440C375179D /* ViewModels */,
+				DA39D13530B7F203982638F7 /* Views */,
+			);
+			path = PurgeTaps;
+			sourceTree = "<group>";
+		};
+		6CCD1D1B2EFE639C1D0DB82A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6C65270A55727615CF6AA60A /* AppPurgeService.swift */,
+				C1EF0507EA9806166DD34213 /* InstalledAppsScanner.swift */,
+				77D599A3F5DCACCA4D165315 /* ProcessEnumerator.swift */,
+				8E2C472D52EC3B0985394C8E /* ProcessIconResolver.swift */,
+				F6EC1DE6F6B48A5776678AD2 /* ProcessTerminationService.swift */,
+				4E18CB54F929D4134C8FDB9E /* SystemAppGuard.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		6FE747BD4AFEA440C375179D /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F33F7530FF0571F297EB6E9C /* ProcessListViewModel.swift */,
+				BE0576DAA16FB7939F0B5346 /* UninstallerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9B2271AE6FAEA14E064EB9EA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				12D59635E8B692CC290D2AF7 /* AppDelegate.swift */,
+				E651AE4B3BCAFD4BACAE95D6 /* MainMenuConfigurator.swift */,
+				FC5462ED298276458FC46AE6 /* MenuBarPanelController.swift */,
+				CFF455BAA979C563822D853B /* PurgeTapsApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A2BF8F969D27AD499BB23F00 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E5114307BAB7F8C90A707566 /* PurgeTaps.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DA39D13530B7F203982638F7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0BE259A11FF6378144C7886F /* GlassMaterial.swift */,
+				CE99A837974E9F591E665D8A /* IconBarView.swift */,
+				B4DC45A83F0E42AE97B40F37 /* ProcessPanelView.swift */,
+				7457CF43D60E74B89C2C645D /* RootPanelView.swift */,
+				093F6F6D382B889333EC27D5 /* UninstallerPanelView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EAC616ACAC06058942FE4451 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0C84526FF1265C9555C850A3 /* AppState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C88A5872414AA21804A31F15 /* PurgeTaps */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD58E8C44F89EF2A7526B265 /* Build configuration list for PBXNativeTarget "PurgeTaps" */;
+			buildPhases = (
+				6BC0FA54898B1276334CFEBE /* Sources */,
+				E92CC857FE2144BEC03E5B9A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PurgeTaps;
+			packageProductDependencies = (
+			);
+			productName = PurgeTaps;
+			productReference = E5114307BAB7F8C90A707566 /* PurgeTaps.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		19FAAC05D8C74E708E23E86C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 125334CF91C60B61309A720A /* Build configuration list for PBXProject "PurgeTaps" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 12A88C53A6A11EFED4BB8E48;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A2BF8F969D27AD499BB23F00 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C88A5872414AA21804A31F15 /* PurgeTaps */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E92CC857FE2144BEC03E5B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F9904156E1061336CE4ACA1 /* Assets.xcassets in Resources */,
+				AA15FCB59C8022294A5D3775 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6BC0FA54898B1276334CFEBE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC2996837733C81DDE4C2088 /* AppDelegate.swift in Sources */,
+				A23FA49719B7E4BF2170C740 /* AppPurgeService.swift in Sources */,
+				DD0C44DF845908ACDAF2252D /* AppState.swift in Sources */,
+				C7347C30FA8AAD5DD32B6C12 /* GlassMaterial.swift in Sources */,
+				D5B445E1270159B7EDC54254 /* IconBarView.swift in Sources */,
+				ECFC3D8E3C318326273010B6 /* InstalledAppsScanner.swift in Sources */,
+				D526A1747AA31F0CDACE78FB /* L10n.swift in Sources */,
+				35EF83D715F2F1CE07834385 /* MainMenuConfigurator.swift in Sources */,
+				316F7C12B56EE211EB07E388 /* MenuBarPanelController.swift in Sources */,
+				5C8E0C083BA15EDC2A3D1AD7 /* ProcessEnumerator.swift in Sources */,
+				A6DF1ACD60FC5D43AA4CE705 /* ProcessIconResolver.swift in Sources */,
+				C98A6271FD4C8FFD6F30D76D /* ProcessListViewModel.swift in Sources */,
+				EBD2DA8944BC6338D02502A6 /* ProcessPanelView.swift in Sources */,
+				05218769CF2C1235B00185EC /* ProcessTerminationService.swift in Sources */,
+				6F3FF9F8702B0F9165C1CEE2 /* PurgeTapsApp.swift in Sources */,
+				A2ED4F5AEC6AA62795B0D4CA /* RootPanelView.swift in Sources */,
+				101897DE6A6DC281DEE4316E /* SystemAppGuard.swift in Sources */,
+				4EB9F943D6207734B5086569 /* UninstallerPanelView.swift in Sources */,
+				55CB67FC65FCF29A233B7E09 /* UninstallerViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		141119BB6E47422C34CBF326 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PurgeTaps/PurgeTaps.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = PurgeTaps/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.purgetaps.app;
+				PRODUCT_NAME = PurgeTaps;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		2030406EB7A36A5B173B9836 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		845F5459B315F14B2B61D245 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PurgeTaps/PurgeTaps.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = PurgeTaps/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.purgetaps.app;
+				PRODUCT_NAME = PurgeTaps;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		8CF464C98163B2B96301733E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		125334CF91C60B61309A720A /* Build configuration list for PBXProject "PurgeTaps" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CF464C98163B2B96301733E /* Debug */,
+				2030406EB7A36A5B173B9836 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AD58E8C44F89EF2A7526B265 /* Build configuration list for PBXNativeTarget "PurgeTaps" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				141119BB6E47422C34CBF326 /* Debug */,
+				845F5459B315F14B2B61D245 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 19FAAC05D8C74E708E23E86C /* Project object */;
+}

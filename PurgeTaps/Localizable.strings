@@ -1,0 +1,73 @@
+/* Navigation */
+"purge.nav.apps" = "Apps";
+"purge.nav.processes" = "Processes";
+
+/* Header */
+"purge.header.subtitle" = "Uninstall apps deeply. Stop runaway processes.";
+
+/* Section hints */
+"purge.section.apps" = "Move the app to Trash and remove matching data under your Library folder.";
+"purge.section.processes" = "End processes you own. Stopping system or other users' tasks may fail (permission).";
+
+/* Search */
+"purge.search.apps" = "Search apps…";
+"purge.search.processes" = "Search processes…";
+
+/* Uninstaller */
+"purge.uninstall.confirm_title" = "Remove “%@”?";
+"purge.uninstall.confirm_message" = "The app will be moved to the Trash and related data in your Library will be removed where found.";
+"purge.uninstall.preview_title" = "Items to remove";
+"purge.uninstall.button_cancel" = "Cancel";
+"purge.uninstall.button_remove" = "Remove";
+"purge.uninstall.success_title" = "Removed";
+"purge.uninstall.success_message" = "The app was moved to Trash and matching Library data was removed when found.";
+"purge.uninstall.done_ok" = "OK";
+"purge.uninstall.blocked_system" = "System apps cannot be removed.";
+"purge.uninstall.empty" = "No applications found";
+"purge.uninstall.loading" = "Loading…";
+"purge.uninstall.trash_finder_denied" = "Could not move the app to the Trash. Approve automation for Finder if prompted, or drag the app to the Trash in Finder yourself.";
+
+/* Process list */
+"purge.proc.filter_mine" = "My processes";
+"purge.proc.filter_all" = "All";
+"purge.proc.column_name" = "Name";
+"purge.proc.column_path" = "Path";
+"purge.proc.column_cpu" = "CPU";
+"purge.proc.column_mem" = "Mem";
+"purge.proc.column_pid" = "PID";
+"purge.proc.column_user" = "User";
+"purge.proc.sort_name" = "Sort: Name";
+"purge.proc.sort_cpu" = "Sort: CPU";
+"purge.proc.sort_memory" = "Sort: Memory";
+"purge.proc.activity_all" = "All";
+"purge.proc.activity_busy" = "Busy";
+"purge.proc.metrics_hint" = "CPU is sampled over ~0.2s (like Activity Monitor). Per-process energy isn’t public on macOS—use CPU and memory as load hints.";
+"purge.proc.sampling" = "Sampling CPU…";
+"purge.proc.refresh" = "Refresh";
+"purge.proc.empty" = "No processes";
+"purge.proc.kill" = "Stop";
+"purge.proc.confirm_title" = "Stop “%@”?";
+"purge.proc.confirm_message" = "PID %d will be sent a quit signal.";
+"purge.proc.force" = "Force stop";
+"purge.proc.stop" = "Stop";
+"purge.proc.blocked" = "This process cannot be stopped from PurgeTaps.";
+"purge.proc.error_sig" = "Could not signal process (code %d).";
+
+/* Errors */
+"purge.error.generic" = "Something went wrong.";
+
+/* Main menu (fix responder / text field submenu hierarchy for LSUIElement apps) */
+"purge.menu.about" = "About %@";
+"purge.menu.hide" = "Hide %@";
+"purge.menu.hide_others" = "Hide Others";
+"purge.menu.show_all" = "Show All";
+"purge.menu.quit" = "Quit %@";
+"purge.menu.edit" = "Edit";
+"purge.menu.undo" = "Undo";
+"purge.menu.redo" = "Redo";
+"purge.menu.cut" = "Cut";
+"purge.menu.copy" = "Copy";
+"purge.menu.paste" = "Paste";
+"purge.menu.select_all" = "Select All";
+"purge.menu.format" = "Format";
+"purge.menu.font" = "Font";
